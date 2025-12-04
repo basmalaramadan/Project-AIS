@@ -1,0 +1,10 @@
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\bin\Debug\Tic-Tac-Toe Game.exe.config
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\bin\Debug\Tic-Tac-Toe Game.exe
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\bin\Debug\Tic-Tac-Toe Game.pdb
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.csproj.AssemblyReference.cache
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\obj\Debug\Tic_Tac_Toe_Game.Properties.Resources.resources
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.csproj.GenerateResource.cache
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.csproj.CoreCompileInputs.cache
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.exe
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.pdb
+D:\Prog\source\source\repos\course 14\Tic-Tac-Toe Game\obj\Debug\Tic_Tac_Toe_Game.frmForm1.resources
